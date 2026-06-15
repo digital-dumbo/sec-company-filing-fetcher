@@ -1,0 +1,5 @@
+brew "glib"
+brew "pango"
+brew "cairo"
+brew "gdk-pixbuf"
+brew "libffi"
